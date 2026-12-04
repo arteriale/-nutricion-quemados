@@ -104,14 +104,16 @@ const microDefs=[
 ];
 const microKeys=microDefs.map((_,i)=>'m'+i);
 const prenanLiquidMicros={m0:239*3.33,m1:23,m2:3.6*40,m3:3.2,m4:6.4,m5:.125,m6:.2393,m7:3.1908,m8:1.1168,m9:.159,m10:3.9,m11:35,m12:.20,m13:1,m14:.1201,m15:1.6,m16:1.4,m17:130,m18:67,m19:7.9,m20:.005,m22:27,m24:43,m25:95,m26:67};
-const prenanPowderMicros={m0:510.1*3.33*.81,m1:29.7*.81,m2:4.7*40*.81,m3:4.9*.81,m4:6.5*.81,m5:.190*.81,m6:.27*.81,m7:3.2*.81,m8:1.1*.81,m9:.1496*.81,m10:4.9*.81,m11:58.6*.81,m12:.51*.81,m13:1.6*.81,m14:.1071*.81,m15:6.3*.81,m16:2.2*.81,m17:148.6*.81,m18:94.2*.81,m19:9.7*.81,m20:.0095*.81,m21:4*.81,m22:31.9*.81,m23:3*.81,m24:70.71*.81,m25:138.7*.81,m26:101.1*.81};
-const alitraqMicros={m0:107*3.33,m1:12.2,m2:.68*40,m3:1.8,m4:7.6,m5:.15,m6:.21,m7:1.164,m8:.8,m9:.23,m10:3.71,m11:27,m12:.31,m13:.94,m14:.13,m15:3.8,m16:1.3,m17:73,m18:53,m19:23,m20:.27,m21:4.6,m22:10,m23:8.8,m24:100,m25:140,m26:130};
+// PreNAN polvo: ficha Nestlé México por 100 kcal utilizables; 100 kcal = 124 mL preparado.
+const prenanPowderMicros={m0:510*3.33/1.24,m1:29.7/1.24,m2:4.7*40/1.24,m3:4.9/1.24,m4:6.5/1.24,m5:.190/1.24,m6:.27/1.24,m7:3.2/1.24,m8:1.1/1.24,m9:.1496/1.24,m10:4.9/1.24,m11:58.6/1.24,m12:.51/1.24,m13:1.6/1.24,m14:.1071/1.24,m15:6.3/1.24,m16:2.2/1.24,m17:148.6/1.24,m18:94.2/1.24,m19:9.7/1.24,m20:.0095/1.24,m21:4/1.24,m22:31.9/1.24,m23:3/1.24,m24:70.71/1.24,m25:138.7/1.24,m26:101.1/1.24};
+// Alitraq: ficha del producto, tabla por 300 mL reconstituidos; normalizado a 100 mL.
+const alitraqMicros={m0:399.6,m1:20,m2:26.67,m3:2,m4:5.33,m5:.20,m6:.2267,m7:2.667,m8:1.333,m9:.2667,m10:40,m11:26.67,m12:.8,m13:2,m14:.1333,m15:5,m16:1.467,m17:73.33,m18:73.33,m19:26.67,m20:.333,m21:8,m22:10,m23:11,m24:100,m25:120,m26:130};
 const fresubinMicros={m18:65.7,m24:58.9,m25:139.4};
 function defaultMicros(type){return type==='alitraq'?{...alitraqMicros}:type==='prenanL'?{...prenanLiquidMicros}:type==='prenanP'?{...prenanPowderMicros}:type==='fresubin'?{...fresubinMicros}:{}}
 const formulas={
  alitraq:{name:'Alitraq',k:100.67,p:5.27,c:16.43,f:1.53,fiber:null,na:null,kmg:null,phos:null},
  prenanL:{name:'PreNAN líquido',k:80,p:2.4,c:8.3,f:4.1,fiber:null,na:null,kmg:null,phos:null},
- prenanP:{name:'PreNAN polvo',k:81,p:2.349,c:8.586,f:4.131,fiber:null,na:null,kmg:null,phos:null},
+ prenanP:{name:'PreNAN polvo',k:80.65,p:2.718,c:8.444,f:3.992,fiber:0,na:57.02,kmg:111.85,phos:75.97},
  fresubin:{name:'Fresubin Fibra',k:100,p:3.7,c:14.8,f:3.5,fiber:1.27,na:58.9,kmg:139.4,phos:65.7},
  custom:{name:'Personalizada',k:null,p:null,c:null,f:null,fiber:null,na:null,kmg:null,phos:null}
 };
