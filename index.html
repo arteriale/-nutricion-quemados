@@ -163,7 +163,7 @@ if(invalid.length){
  $('clinicalNote').textContent='Cálculo bloqueado. Corrige los datos del paciente antes de generar la nota clínica.';
  lastNote='';renderMicroTable(Number.isFinite(age)?age:0);return;
 }
-const sc=w>0?(4*w+7)/(w+90):NaN,scq=sc*tbsa/100;let a,b,ageBand;if(age<1){a=2100;b=1000;ageBand='<1 año'}else if(age<12){a=1800;b=1300;ageBand='1–11 años'}else{a=1500;b=1500;ageBand='≥12 años'}const goal=a*sc+b*scq;const {total:A,volume}=sourceMacroTotals();const energyPct=A.k/goal*100;
+const sc=w>0?(4*w+7)/(w+90):NaN,scq=sc*tbsa/100;let a,b,ageBand;if(age<1){a=2100;b=1000;ageBand='<1 año'}else if(age<12){a=1800;b=1300;ageBand='1–11 años'}else{a=1500;b=1500;ageBand='≥12 años'}const goal=a*sc+b*scq;const {total:A,volume,unknown}=sourceMacroTotals();const energyPct=A.k/goal*100;
 const idealPct={c:60,p:25,f:15};
 const referencePct={p:[20,25],c:[60,70],f:[20,25]};
 const idealGrams={p:goal*.25/4,c:goal*.60/4,f:goal*.15/9};const goalDisplay=Math.round(goal);
