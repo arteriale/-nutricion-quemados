@@ -113,7 +113,7 @@ const fresubinMicros={m0:395.48,m1:15.89,m2:20.34,m3:1.864,m4:6.356,m5:.1898,m6:
 function defaultMicros(type){return type==='alitraq'?{...alitraqMicros}:type==='prenanL'?{...prenanLiquidMicros}:type==='prenanP'?{...prenanPowderMicros}:type==='fresubin'?{...fresubinMicros}:{}}
 const formulas={
  alitraq:{name:'Alitraq',k:100.67,p:5.267,c:16.433,f:1.533,fiber:null,na:100,kmg:120,phos:73.333},
- prenanL:{name:'PreNAN líquido',k:80,p:2.4,c:8.3,f:4.1,fiber:0,na:43,kmg:95,phos:67},
+ prenanL:{name:'PreNAN líquido',k:80,p:2.4,c:8.3,f:4.1,fiber:null,na:null,kmg:null,phos:null},
  prenanP:{name:'PreNAN polvo',k:80.65,p:2.718,c:8.444,f:3.992,fiber:0,na:57.02,kmg:111.85,phos:75.97},
  fresubin:{name:'Fresubin Fibra (lata 236 mL)',k:100,p:3.729,c:14.746,f:3.517,fiber:1.271,na:59.07,kmg:139.24,phos:65.85},
  custom:{name:'Personalizada',k:null,p:null,c:null,f:null,fiber:null,na:null,kmg:null,phos:null}
