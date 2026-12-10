@@ -11,14 +11,17 @@ Aplicación web estática y PWA opcional. No requiere cuenta, servidor de cálcu
 
 ## Qué incluye
 - Ecuación energética de Galveston del archivo original, con SCT/SCTQ.
-- Distribución objetivo de macros: proteína 15–25%, carbohidratos 60–65%, lípidos 10–20%; semáforo verde/amarillo/rojo.
+- Metas de macros: HC 60%, proteína 25%, lípidos 15%. Semáforo de distribución: HC 60–70%, proteína 20–25%, lípidos 15–25%.
+- Meta proteica en g/kg/día, con alerta si la meta o el aporte superan 4 g/kg/día.
 - Mezcla de múltiples fórmulas y captura de volumen en mL/día o mL/h.
-- Alitraq, PreNAN líquido, PreNAN polvo, Fresubin Fibra y fórmulas personalizadas.
+- Alitraq, Alfaré, PreNAN líquido, PreNAN polvo, Fresubin Fibra y fórmulas personalizadas.
 - Tabla de micronutrientes para quemados pediátricos, aporte conocido por fórmula, captura de suplemento y comparación con el objetivo disponible.
 - Nota clínica copiable y diseño adaptable a móvil/escritorio.
 
 ## Procedencia de datos y límites
 - Alitraq: ficha técnica de Abbott, composición aproximada por 100 mL.
+- Alfaré: etiqueta Nestlé 2022, columna por 100 kcal convertida a 100 mL (100 kcal = 148.7 mL). Cromo y molibdeno ND.
+- Vitamina D: 400–800 UI/día, de la hoja de cálculo de la unidad.
 - PreNAN líquido: PLM, composición por 100 mL.
 - PreNAN polvo: ficha de Nestlé México, columna por 100 kcal convertida a 100 mL usando 81 kcal/100 mL de dilución estándar.
 - Fresubin Fibra: macros, fibra y electrolitos se cargan con los valores comunicados para la lata de 236 mL. Se desconocen las cantidades cuantitativas de vitaminas y oligoelementos en la ficha pública consultada, por lo que quedan como ND. La presencia del nutriente en la lista de ingredientes no permite inferir su cantidad.
