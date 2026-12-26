@@ -167,6 +167,7 @@ if(invalid.length){
  $('mobileGoal').textContent='—';$('mobileGiven').textContent='—';
  $('weightInfo').textContent='Completa y corrige los campos obligatorios para calcular.';
  $('adequacyGrid').innerHTML='';$('summaryRows').innerHTML='';
+ $('macroRangeRows').innerHTML='<tr><td colspan="4">Cálculo bloqueado por datos inválidos o incompletos.</td></tr>';
  $('warnings').innerHTML=invalid.map(x=>`<div class="alert error">${esc(x)}</div>`).join('');
  $('volumeRows').innerHTML='<tr><td colspan="2">Cálculo bloqueado por datos inválidos o incompletos.</td></tr>';
  $('goalVolumes').innerHTML='';$('volumeNote').textContent='No se estiman volúmenes mientras existan errores en los datos del paciente.';
@@ -212,7 +213,7 @@ $('microTable').addEventListener('input',e=>{
 });
 $('addFormula').addEventListener('click',()=>{sources.push({id:nextId++,type:'custom',vol:'',k:'',p:'',c:'',f:'',fiber:'',na:'',kmg:'',phos:'',micro:{}});renderSources();renderMicroEditors();calc()});
 ['age','months','weight','tbsaIn','tbsaNow','ideal'].forEach(id=>$(id).addEventListener('input',()=>calc()));
-$('reset').addEventListener('click',()=>{['age','months','weight','tbsaIn','tbsaNow','ideal'].forEach(id=>$(id).value='0');sources=[{id:1,type:'fresubin',vol:'0',micro:defaultMicros('fresubin')}];nextId=2;renderSources();renderMicroEditors();calc()});
+$('reset').addEventListener('click',()=>{['age','months','weight','tbsaIn','tbsaNow','ideal'].forEach(id=>$(id).value='0');sources=[{id:1,type:'fresubin',vol:'0',micro:defaultMicros('fresubin')}];nextId=2;microDefs.forEach((_,i)=>{const el=$(`supp-${i}`);if(el)el.value=''});renderSources();renderMicroEditors();calc()});
 renderSources();renderMicroEditors();calc();
 if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 })();
